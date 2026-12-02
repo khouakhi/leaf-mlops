@@ -1,6 +1,6 @@
 {
   "model_repo": "YOUR_HF_USERNAME/leaf-classifier",
-  "revision": "v1",
+  "revision": "v2",
   "space_repo": "YOUR_HF_USERNAME/leaf-checker",
   "confidence_threshold": 0.0,
   "min_brightness": 0.0,
